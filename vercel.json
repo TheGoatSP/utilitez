@@ -1,0 +1,13 @@
+{
+  "experimentalServices": {
+    "frontend": {
+      "entrypoint": "Client",
+      "routePrefix": "/",
+      "framework": "vite"
+    },
+    "api": {
+      "entrypoint": "server",
+      "routePrefix": "/_/backend"
+    }
+  }
+}
